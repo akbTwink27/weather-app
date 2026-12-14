@@ -1,0 +1,13 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node -e \"require('node:fs').cpSync('public', 'dist', { recursive: true })\"",
+    "start": "npm run build && node server.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
